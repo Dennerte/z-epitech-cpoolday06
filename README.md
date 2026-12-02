@@ -4,6 +4,11 @@ A collection of C string utilities for copying, comparing, reversing, and changi
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Null-terminated string handling, including bounded copying and comparison.
+- Character classification, case conversion, and unit tests for selected functions.
+
 ## Build and run
 
 These exercises provide functions you can call from a small C test program. For example, call `my_revstr()` with a writable character array. The examples in `tests/` cover individual functions.
